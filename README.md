@@ -1,61 +1,64 @@
-# Urban-Climate-Intelligence
+# 🌡️ AI-Powered Urban Climate Intelligence and Adaptive Cooling Recommendation Platform
 
-AI-Powered Urban Climate Intelligence and Adaptive Cooling Recommendation Platform
+An AI platform that **predicts urban heat hotspots**, explains **what causes them**, and recommends
+**data-driven cooling strategies** (trees, cool roofs, water bodies, etc.) with estimated temperature reduction.
 
----
+![Python](https://img.shields.io/badge/Python-3.10+-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![License](https://img.shields.io/badge/License-MIT-green)
 
-# Project Overview
+## 🚨 Problem
+Cities are heating faster than rural areas because of concrete, low vegetation and traffic
+(the **Urban Heat Island** effect). Planners lack a simple tool to see *where* heat is worst and *what to do* about it.
 
-The AI-Powered Urban Climate Intelligence and Adaptive Cooling Recommendation Platform is a web-based application designed to analyze urban temperature conditions and identify areas affected by excessive heat.
+## 💡 Solution
+1. **Predict** land surface temperature per city zone using a Random Forest model.
+2. **Explain** the key drivers (vegetation, building density, albedo, etc.).
+3. **Recommend** the best cooling interventions per hotspot, with estimated °C reduction.
+4. **Simulate** what-if scenarios using interactive sliders.
 
-It uses Artificial Intelligence and Machine Learning techniques to predict temperature patterns and recommend suitable cooling strategies for different urban locations.
+## ✨ Features
+- Interactive urban heat map
+- Heat risk classification (Low / Moderate / High / Extreme)
+- Feature importance analysis
+- Adaptive cooling recommendations with estimated impact
+- What-if scenario simulator
+- Upload your own city CSV
 
-The system helps urban planners and citizens make better decisions to reduce heat exposure and improve environmental conditions.
+## 🧱 Project Structure
+```
+urban-climate-ai/
+├── app.py                  # Streamlit dashboard
+├── src/
+│   ├── data_generator.py   # Synthetic city data (replace with real data)
+│   ├── model.py            # ML heat prediction
+│   └── recommender.py      # Cooling recommendation engine
+├── requirements.txt
+└── LICENSE
+```
 
-# Problem Statement
+## 🚀 Getting Started
+```bash
+git clone https://github.com/<your-username>/urban-climate-ai.git
+cd urban-climate-ai
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run app.py
+```
 
-Many urban areas experience increased temperatures due to buildings, roads, reduced green spaces, and human activities.
+## 📊 Custom Data Format
+Your CSV needs these columns: `row, col, ndvi, canopy_cover, building_density, albedo,
+water_distance_km, traffic_index, population_density, land_surface_temp`
 
-# Project Objectives
+## 🛠️ Tech Stack
+Python · scikit-learn · Pandas · NumPy · Plotly · Streamlit
 
-- Monitor and analyze urban temperature.
-- Identify high-temperature areas.
-- Predict future temperature patterns.
-- Recommend suitable cooling strategies.
-- Promote green spaces and sustainable development.
+## 🗺️ Roadmap
+- [ ] Real satellite data (Landsat / Sentinel-2 via Google Earth Engine)
+- [ ] IoT sensor integration
+- [ ] Heat-wave forecasting with LSTM
+- [ ] Cost-benefit analysis per intervention
+- [ ] Deploy on Streamlit Cloud
 
-# User Roles
+## 📄 License
+MIT – see [LICENSE](LICENSE).
 
-- Admin
-- Urban Planner
-- Public User
-
-# Module List
-
-## 1. Dashboard
-
-Provides an overview of temperature, humidity, and heat-risk levels.
-
-## 2. Climate Data Collection
-
-Collects environmental and climate data.
-
-## 3. Urban Heat Analysis
-
-Identifies high-temperature areas.
-
-## 4. AI-Based Temperature Prediction
-
-Predicts temperature patterns using Machine Learning.
-
-## 5. Adaptive Cooling Recommendation
-
-Recommends tree plantation, rooftop gardens, green spaces, and reflective roof materials.
-
-## 6. Location-Based Heat Map
-
-Displays urban heat-risk levels using maps.
-
-## 7. Report Generation
-
-Generates climate analysis reports.
+> ⚠️ Current version uses synthetic data for demonstration. Estimated cooling values are model-based approximations.
