@@ -37,7 +37,7 @@ urban-climate-ai/
 
 ## 🚀 Getting Started
 ```bash
-git clone https://github.com/<your-username>/urban-climate-ai.git
+git clone https://github.com/<subash0312>/urban-climate-ai.git
 cd urban-climate-ai
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
